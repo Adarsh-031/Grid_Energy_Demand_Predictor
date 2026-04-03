@@ -1,0 +1,15 @@
+Day,Temperature_C,Humidity_pct,WindSpeed_kmh,Rainfall_mm,EnergyDemand_MWh
+Mon-W1,38,65,12,0,156
+Tue-W1,35,70,8,0,152
+Wed-W1,28,55,15,5,115
+Thu-W1,22,45,20,12,76
+Fri-W1,40,72,10,0,171
+Sat-W1,36,68,14,0,158
+Sun-W1,25,60,18,8,102
+Mon-W2,42,75,8,0,181
+Tue-W2,30,50,22,0,117
+Wed-W2,18,40,25,15,54
+Thu-W2,33,62,12,3,135
+Fri-W2,37,78,6,0,172
+Sat-W2,24,55,16,10,98
+Sun-W2,41,80,9,0,184
